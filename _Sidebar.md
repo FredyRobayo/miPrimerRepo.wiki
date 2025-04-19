@@ -1,3 +1,3 @@
 # Explorador de secciones
 
-[Proyecto](.\proyecto)
+[Proyecto](.\Proyecto)
